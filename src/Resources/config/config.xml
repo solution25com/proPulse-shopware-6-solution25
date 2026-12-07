@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>API credentials</title>
+        <title lang="de-DE">API-Zugangsdaten</title>
+        <component name="solu1-stathubs-account">
+            <name>account</name>
+        </component>
+        <input-field type="text">
+            <name>shopUrl</name>
+            <label>Shop URL</label>
+            <label lang="de-DE">Shop-URL</label>
+            <helpText>Copy the shop URL, access key and secret into proPulse, or scan the QR code in the proPulse app.</helpText>
+            <helpText lang="de-DE">Kopieren Sie Shop-URL, Access Key und Secret in proPulse oder scannen Sie den QR-Code in der proPulse-App. Das Secret wird unter Einstellungen, System, Integrationen nicht erneut angezeigt.</helpText>
+            <copyable>true</copyable>
+            <disabled>true</disabled>
+        </input-field>
+        <input-field type="text">
+            <name>accessKey</name>
+            <label>Access key</label>
+            <label lang="de-DE">Access Key</label>
+            <copyable>true</copyable>
+            <disabled>true</disabled>
+        </input-field>
+        <input-field type="text">
+            <name>secretKey</name>
+            <label>Secret key</label>
+            <label lang="de-DE">Secret Key</label>
+            <copyable>true</copyable>
+            <disabled>true</disabled>
+        </input-field>
+        <component name="solu1-stathubs-credentials-qr">
+            <name>qrCode</name>
+        </component>
+    </card>
+    <card>
+        <title>Permissions</title>
+        <title lang="de-DE">Berechtigungen</title>
+        <input-field type="text">
+            <name>permissionsInfo</name>
+            <label>Access level</label>
+            <label lang="de-DE">Zugriffsstufe</label>
+            <helpText>View only: Order, Delivery, Transaction, Payment method, State machine, State machine state, Currency. Edit, create and delete are not granted.</helpText>
+            <helpText lang="de-DE">Nur Ansicht: Bestellung, Lieferung, Transaktion, Zahlungsart, Zustandsmaschine, Zustand, Währung. Bearbeiten, Erstellen und Löschen sind nicht erlaubt.</helpText>
+            <disabled>true</disabled>
+        </input-field>
+    </card>
+</config>

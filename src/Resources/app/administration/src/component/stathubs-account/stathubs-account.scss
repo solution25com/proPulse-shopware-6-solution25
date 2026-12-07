@@ -1,0 +1,15 @@
+.stathubs-account {
+    margin-bottom: 24px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d1d9e0;
+
+    &__title {
+        margin: 0 0 4px;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    &__help {
+        margin: 0 0 16px;
+    }
+}

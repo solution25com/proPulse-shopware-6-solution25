@@ -1,0 +1,11 @@
+{
+    "stathubs-credentials-qr": {
+        "help": "Scan this code in the proPulse app. It fills the shop URL, access key and secret."
+    },
+    "stathubs-account": {
+        "title": "Your proPulse account",
+        "help": "Your shop is already connected. Log in to the proPulse app or web app with these credentials.",
+        "email": "Email",
+        "password": "Password"
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "main.js": {
+    "file": "assets/solu1-stat-hubs-iQmNc9kV.js",
+    "name": "solu1-stat-hubs",
+    "src": "main.js",
+    "isEntry": true,
+    "css": [
+      "assets/solu1-stat-hubs-D8PqOpwO.css"
+    ]
+  }
+}

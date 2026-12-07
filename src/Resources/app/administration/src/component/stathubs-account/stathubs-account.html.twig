@@ -1,0 +1,23 @@
+<div
+    v-if="managedShop && email"
+    class="stathubs-account"
+>
+    <h3 class="stathubs-account__title">
+        {{ $t('stathubs-account.title') }}
+    </h3>
+    <p class="stathubs-account__help">
+        {{ $t('stathubs-account.help') }}
+    </p>
+    <sw-text-field
+        :label="$t('stathubs-account.email')"
+        :value="email"
+        copyable
+        disabled
+    />
+    <sw-text-field
+        :label="$t('stathubs-account.password')"
+        :value="password"
+        copyable
+        disabled
+    />
+</div>

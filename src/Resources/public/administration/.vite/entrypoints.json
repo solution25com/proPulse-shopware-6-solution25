@@ -1,0 +1,25 @@
+{
+  "base": "/bundles/solu1stathubs/administration/",
+  "entryPoints": {
+    "solu1-stat-hubs": {
+      "css": [
+        "/bundles/solu1stathubs/administration/assets/solu1-stat-hubs-D8PqOpwO.css"
+      ],
+      "dynamic": [],
+      "js": [
+        "/bundles/solu1stathubs/administration/assets/solu1-stat-hubs-iQmNc9kV.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

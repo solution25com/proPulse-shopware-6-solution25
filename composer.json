@@ -1,0 +1,45 @@
+{
+  "name": "solu1/stat-hubs",
+  "description": "Creates a view-only Shopware integration for proPulse and shows the shop URL, access key and secret.",
+  "keywords": [
+    "shopware",
+    "propulse"
+  ],
+  "version": "2.1.0",
+  "type": "shopware-platform-plugin",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Profihost GmbH",
+      "homepage": "https://www.profihost.com/"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "solu1\\StatHubs\\": "src/"
+    }
+  },
+  "require": {
+    "shopware/core": "^6.6.0"
+  },
+  "extra": {
+    "shopware-plugin-class": "solu1\\StatHubs\\solu1StatHubs",
+    "plugin-icon": "src/Resources/config/plugin.png",
+    "label": {
+      "de-DE": "proPulse - Umsatz in deiner App",
+      "en-GB": "proPulse - Dashboard in your Mobile"
+    },
+    "description": {
+      "de-DE": "Erstellt eine Shopware-Integration mit Nur-Lese-Zugriff für die proPulse-App. Die Einstellungen zeigen Shop-URL, Access Key, Secret und einen QR-Code zum Verbinden.",
+      "en-GB": "Creates a view-only Shopware integration for the proPulse app. Settings show the shop URL, access key, secret and a QR code the mobile app can scan to connect."
+    },
+    "supportLink": {
+      "de-DE": "https://accounts.shopware.com",
+      "en-GB": "https://accounts.shopware.com"
+    },
+    "manufacturerLink": {
+      "de-DE": "https://solution25.com",
+      "en-GB": "https://solution25.com"
+    }
+  }
+}
